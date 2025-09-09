@@ -1,0 +1,13 @@
+version: "3.8"
+
+services:
+  app:
+    build: .
+    container_name: test_secrets
+    secrets:
+      - mi_secret
+
+secrets:
+  mi_secret:
+    file: ./mi_secret.txt
+
